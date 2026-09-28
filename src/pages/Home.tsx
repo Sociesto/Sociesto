@@ -37,17 +37,17 @@ export default function Home() {
 
           <div className="relative z-20 grid min-h-[372px] grid-cols-1 items-center gap-8 lg:grid-cols-[0.92fr_1.08fr] lg:gap-4">
             <div className="max-w-[30rem]">
-              <Tag>Home</Tag>
+              <Tag>GROWTH IN MOTION</Tag>
               <h1 className="font-georgia mt-4 text-4xl font-bold leading-[1.04] text-ink sm:text-5xl lg:text-[2.75rem]">
-                <span className="font-body text-brand">Smart</span> Strategies<br />
-                <span className="font-body text-brand">Real</span> Results<br />
+                <span className="font-body text-brand">Sharper</span> Strategies<br />
+                <span className="font-body text-brand">Proven</span> Results<br />
                 <span className="font-body text-brand">Stronger</span> Brands
               </h1>
               <p className="mt-5 max-w-[29rem] text-sm leading-snug text-ink sm:text-base">
-                Every campaign is designed with purpose. From first impressions to lasting customer relationships, we help your brand grow with confidence.
+                Every strategy starts with understanding - your brand, your audience, your vision. From first impression to lasting connection, we help you grow with clarity and confidence.
               </p>
               <Link to="/contact" className="btn-primary mt-7 inline-flex px-6 py-3 text-xs animate-pulse-glow">
-                Let's Grow Together
+                BOOK CONSULTATION
               </Link>
             </div>
           </div>
@@ -80,7 +80,7 @@ export default function Home() {
 
       {/* Solutions */}
       <section data-reveal className="reveal-up container-page py-16">
-        <Tag>How We Work</Tag>
+        <Tag>HOW WE WORK</Tag>
         <h2 className="font-georgia mt-4 text-3xl font-bold text-ink sm:text-4xl">
           Digital Solutions That Drive <span className="text-brand">Growth.</span>
         </h2>
@@ -100,12 +100,12 @@ export default function Home() {
       {/* Process */}
       <section data-reveal className="reveal-up bg-[#f2dcc0] border-y border-black/5 py-16 relative overflow-hidden">
         <div className="container-page text-center">
-          <Tag>Our Process</Tag>
+          <Tag>OUR PROCESS</Tag>
           <h2 className="font-georgia mt-4 text-3xl font-bold text-ink sm:text-4xl">
             How We Turn Strategy Into <span className="text-brand">Results.</span>
           </h2>
           <p className="mx-auto mt-3 max-w-xl text-sm text-ink/70">
-            A simple, repeatable process that keeps every project moving with clarity and momentum.
+            A simple, honest process - built on real conversations, not assumptions, so every project moves with clarity.
           </p>
           <div className="mt-10 grid grid-cols-1 gap-6 text-left sm:grid-cols-2 lg:grid-cols-4">
             {PROCESS_STEPS.map((p) => (
@@ -123,15 +123,20 @@ export default function Home() {
       <section data-reveal className="reveal-up mt-8 rounded-[36px] bg-[linear-gradient(135deg,rgba(255,243,226,0.98),rgba(240,247,255,0.95))] py-16 shadow-[0_16px_40px_rgba(110,57,23,0.08)]">
         <div className="container-page grid grid-cols-1 items-start gap-10 lg:grid-cols-2">
           <div>
-            <Tag>Our Support</Tag>
+            <Tag>OUR SUPPORT</Tag>
             <h2 className="font-georgia mt-4 text-3xl font-bold text-ink sm:text-4xl">
               A Team That's Invested in Your <span className="text-brand">Success.</span>
             </h2>
             <p className="mt-4 font-semibold text-ink">
-              Get 1:1 Support From Our Digital Marketing Experts
+              Real People. Real Conversations. Real Support - Every Step of the Way.
             </p>
             <ul className="mt-5 space-y-3">
-              {["Custom growth strategies", "Transparent reporting", "Dedicated account manager", "Fast, responsive support"].map((item) => (
+              {[
+                "Custom strategies, not templates",
+                "Transparent, honest reporting",
+                "A dedicated point of contact, always",
+                "Quick to respond, quicker to care.",
+              ].map((item) => (
                 <li key={item} className="flex items-center gap-3 text-sm text-ink/80">
                   <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand text-xs text-white">✓</span>
                   {item}
@@ -139,11 +144,10 @@ export default function Home() {
               ))}
             </ul>
             <p className="mt-5 text-sm text-ink/70">
-              Our team provides personalized support, actionable insights, and
-              data-driven solutions to help your brand grow with confidence.
+              We don't believe in one-size-fits-all. Every strategy is personalized, every decision is fact-based, and your vision always comes first.
             </p>
             <Link to="/contact" className="btn-primary mt-6 inline-flex">
-              Book Consultation
+              BOOK CONSULTATION
             </Link>
           </div>
           <div className="space-y-5">
@@ -162,9 +166,9 @@ export default function Home() {
 
       {/* Testimonials */}
       <section data-reveal className="reveal-up container-page py-16">
-        <Tag>Testimonials</Tag>
+        <Tag>IN THEIR WORDS</Tag>
         <h2 className="font-georgia mt-4 text-3xl font-bold text-ink sm:text-4xl">
-          Trusted by <span className="text-brand">Brands.</span> Driven by <span className="text-brand">Results.</span>
+          Don't Just Take Our <span className="text-brand">Word For It.</span>
         </h2>
         <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
           {TESTIMONIALS.map((t) => (
@@ -189,12 +193,12 @@ export default function Home() {
           ))}
         </div>
         <div className="trust-stats mt-10 rounded-[28px] border border-brand/15 bg-white/45 p-3 sm:p-4">
-          <p className="mb-3 px-2 text-xs font-black uppercase tracking-[0.22em] text-brand/75">Trusted by growing brands</p>
+          <p className="mb-3 px-2 text-xs font-black uppercase tracking-[0.22em] text-brand/75">The Numbers Behind the Trust.</p>
           <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
-            <StatBadge value="120+" label="Projects Delivered" />
-            <StatBadge value="98%" label="Client Satisfaction" />
-            <StatBadge value="8+" label="Years Active" />
-            <StatBadge value="35+" label="Team Members" />
+            <StatBadge value="[ X+ ]" label="Projects Delivered" />
+            <StatBadge value="[ X% ]" label="Client Satisfaction" />
+            <StatBadge value="[ X+ ]" label="Years Active" />
+            <StatBadge value="[ X ]" label="Team Members" />
           </div>
         </div>
       </section>
@@ -204,12 +208,12 @@ export default function Home() {
         <div className="rounded-[36px] border border-brand/10 bg-white/70 p-7 shadow-[0_16px_40px_rgba(110,57,23,0.08)] backdrop-blur-sm sm:p-10">
           <div className="grid gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
             <div className="text-left">
-              <Tag>Who We Work With</Tag>
+              <Tag>WHO WE WORK WITH</Tag>
               <h2 className="font-georgia mt-4 text-3xl font-bold text-ink sm:text-4xl">
-                Industries We've Helped <span className="text-brand">Grow.</span>
+                Different Industries. One Focus - <span className="text-brand">Your Growth.</span>
               </h2>
               <p className="mt-4 max-w-xl text-sm leading-relaxed text-ink/70">
-                We partner with brands that want more than a campaign — they want momentum. Our work blends strategy, storytelling, and data to help ambitious teams scale with confidence.
+                Every industry moves differently. We take the time to understand yours - then build a strategy shaped around your audience, not a generic template.
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
                 {INDUSTRIES.map((industry) => (
@@ -242,7 +246,7 @@ export default function Home() {
           <div className="text-center">
             <Tag>FAQ</Tag>
             <h2 className="font-georgia mt-4 text-3xl font-bold text-ink sm:text-4xl">
-              Questions? <span className="text-brand">We've Got Answers.</span>
+              Got Questions? <span className="text-brand">We've Got Clarity.</span>
             </h2>
           </div>
           <div className="mt-10 grid grid-cols-1 gap-4 md:grid-cols-2">
@@ -262,7 +266,7 @@ export default function Home() {
             ))}
           </div>
           <div className="mt-8 text-center">
-            <Link to="/contact" className="btn-outline">More Questions? Get In Touch</Link>
+            <Link to="/contact" className="btn-outline">Didn't Find Your Answer? Ask Us Directly.</Link>
           </div>
         </div>
       </section>
@@ -270,7 +274,7 @@ export default function Home() {
       {/* Big statement */}
       <section className="overflow-hidden py-6">
         <p className="home-statement select-none whitespace-nowrap text-center font-georgia text-[14vw] font-bold leading-none text-brand/10 sm:text-[8vw]">
-          LET'S WORK TOGETHER
+          WE BUILD DIGITAL LEGACIES.
         </p>
       </section>
     </div>

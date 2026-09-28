@@ -13,31 +13,31 @@ export const ORBIT_ICONS = [
 export const SOLUTIONS = [
   {
     icon: "🔍",
-    title: "SEO Optimization",
-    desc: "Rank higher on search engines with technical SEO, content, and link-building strategies that compound over time.",
+    title: "Social Media Marketing",
+    desc: "From content to community, we build a presence that's consistent, engaging, and built around your real audience.",
     tone: "card--orange",
     accent: "card-accent--orange",
   },
   {
     icon: "📣",
     title: "Performance Marketing",
-    desc: "ROI-focused campaigns that drive qualified leads, increase conversions, and maximize your marketing investment.",
+    desc: "Every rupee tracked, every campaign accountable. We turn ad spend into qualified leads and measurable conversions.",
     tone: "card--sky",
     accent: "card-accent--sky",
   },
   {
     icon: "📊",
-    title: "Analytics & Insights",
-    desc: "Data-driven reporting so you always know what's working, what isn't, and where to invest next.",
+    title: "Brand & Marketing Strategy",
+    desc: "No guesswork, just clarity. We study your vision first, then build a strategy that's built to last.",
     tone: "card--yellow",
     accent: "card-accent--yellow",
   },
 ];
 
 export const GROWTH_STEPS = [
-  { icon: "🎯", title: "Growth Strategy", desc: "Build a clear roadmap to scale your brand, attract the right audience, and achieve sustainable business growth.", tone: "card--orange" },
-  { icon: "📈", title: "Data-Driven Execution", desc: "Every campaign is backed by insights and iteration, so budgets go where they perform best.", tone: "card--sky" },
-  { icon: "🚀", title: "Ongoing Optimization", desc: "We don't stop at launch — we test, refine, and scale what works to keep momentum building.", tone: "card--yellow" },
+  { icon: "🎯", title: "We Actually Listen", desc: "No cookie-cutter decks. We sit down, understand your brand, and build a strategy around you - not a template.", tone: "card--orange" },
+  { icon: "📈", title: "We Show Our Work", desc: "No vague reports, no vanity metrics. You'll always know exactly what's working and why.", tone: "card--sky" },
+  { icon: "🚀", title: "We Stay in the Game", desc: "Launch day isn't the finish line. We keep testing, tweaking, and pushing until growth actually sticks.", tone: "card--yellow" },
 ];
 
 export const TESTIMONIALS = [
@@ -47,24 +47,24 @@ export const TESTIMONIALS = [
 ];
 
 export const PROCESS_STEPS = [
-  { step: "01", title: "Discover", desc: "We dive into your brand, audience, and goals to uncover the opportunities that matter most.", tone: "card--orange" },
-  { step: "02", title: "Strategize", desc: "A tailored roadmap — channels, messaging, and milestones — built around what actually moves your numbers.", tone: "card--sky" },
-  { step: "03", title: "Execute", desc: "Our team designs, builds, and launches campaigns with precision, speed, and attention to detail.", tone: "card--yellow" },
+  { step: "01", title: "Discover", desc: "We start with a conversation - understanding your brand, your vision, and what growth actually means to you.", tone: "card--orange" },
+  { step: "02", title: "Strategize", desc: "No templates, no copy-paste plans. We build a strategy around what needs to be capitalized for your brand.", tone: "card--sky" },
+  { step: "03", title: "Execute", desc: "Our team designs, builds, and launches campaigns with precision, speed, and attention to every detail.", tone: "card--yellow" },
   { step: "04", title: "Optimize", desc: "We track performance closely and refine continuously, so results keep compounding month over month.", tone: "card--mint" },
 ];
 
 export const INDUSTRIES = [
-  { name: "E-commerce", detail: "Conversion-first growth for product-led brands.", tone: "card--orange", accent: "card-accent--orange" },
-  { name: "SaaS & Tech", detail: "Demand generation and lifecycle campaigns that scale.", tone: "card--sky", accent: "card-accent--sky" },
-  { name: "Hospitality", detail: "Guest experience and bookings that keep momentum high.", tone: "card--yellow", accent: "card-accent--yellow" },
-  { name: "Healthcare", detail: "Trust-led messaging for modern care brands.", tone: "card--mint", accent: "card-accent--mint" },
-  { name: "Real Estate", detail: "Visibility and lead quality for ambitious property brands.", tone: "card--orange", accent: "card-accent--orange" },
-  { name: "Fashion & Beauty", detail: "Creative storytelling that converts scrolls into sales.", tone: "card--sky", accent: "card-accent--sky" },
+  { name: "EdTech", detail: "Content and campaigns that build trust with learners and parents alike.", tone: "card--orange", accent: "card-accent--orange" },
+  { name: "Hospitality", detail: "Visual storytelling and social strategy that turn browsers into bookings.", tone: "card--sky", accent: "card-accent--sky" },
+  { name: "Textile", detail: "Brand identity and content that bring craftsmanship to a digital audience.", tone: "card--yellow", accent: "card-accent--yellow" },
+  { name: "E-commerce", detail: "Conversion-focused strategy that turns product pages into purchases.", tone: "card--mint", accent: "card-accent--mint" },
+  { name: "Fashion", detail: "Creative content and campaigns that make your brand impossible to scroll past.", tone: "card--orange", accent: "card-accent--orange" },
+  { name: "Beauty", detail: "Visual storytelling and strategy that help beauty brands and studios build trust and bookings.", tone: "card--sky", accent: "card-accent--sky" },
 ];
 
 export const HOME_FAQS = [
-  { q: "How quickly can we get started?", a: "Most projects kick off within one to two weeks of our first call, depending on current scope and capacity." },
-  { q: "Do you work with small businesses?", a: "Yes — we work with brands of every size, from early-stage startups to established enterprises." },
-  { q: "What makes Sociesto different?", a: "We pair creative thinking with rigorous data — every campaign is designed to be both memorable and measurable." },
-  { q: "Is there a minimum contract length?", a: "No long lock-ins. Most clients work with us month-to-month once the initial strategy phase wraps up." },
+  { q: "How quickly can we get started?", a: "It starts with a conversation. Book a call, tell us about your brand, and we'll take it from there - no long onboarding, no waiting around." },
+  { q: "Do you work with small businesses?", a: "Yes, small businesses are exactly who we're built for. If you're looking to grow your online presence with a partner who actually listens, that's us." },
+  { q: "What makes Sociesto different?", a: "We don't guess. Every strategy starts with real conversations about your brand and your vision - not templates or assumptions." },
+  { q: "Is there a minimum contract length?", a: "No. We believe in earning your trust every month, not locking you into anything." },
 ];
