@@ -195,10 +195,10 @@ export default function Home() {
         <div className="trust-stats mt-10 rounded-[28px] border border-brand/15 bg-white/45 p-3 sm:p-4">
           <p className="mb-3 px-2 text-xs font-black uppercase tracking-[0.22em] text-brand/75">The Numbers Behind the Trust.</p>
           <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
-            <StatBadge value="[ X+ ]" label="Projects Delivered" />
-            <StatBadge value="[ X% ]" label="Client Satisfaction" />
-            <StatBadge value="[ X+ ]" label="Years Active" />
-            <StatBadge value="[ X ]" label="Team Members" />
+            <StatBadge value="[ 40+ ]" label="Projects Delivered" />
+            <StatBadge value="[ 95% ]" label="Client Satisfaction" />
+            <StatBadge value="[ 3+ ]" label="Years Active" />
+            <StatBadge value="[ 9 ]" label="Team Members" />
           </div>
         </div>
       </section>

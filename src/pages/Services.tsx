@@ -96,10 +96,10 @@ export default function Services() {
           </div>
 
           <div className="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-4">
-            <StatBadge value="120+" label="Projects Delivered" />
-            <StatBadge value="98%" label="Client Satisfaction" />
-            <StatBadge value="8+" label="Years Active" />
-            <StatBadge value="35+" label="Team Members" />
+            <StatBadge value="40+" label="Projects Delivered" />
+            <StatBadge value="95%" label="Client Satisfaction" />
+            <StatBadge value="3+" label="Years Active" />
+            <StatBadge value="9+" label="Team Members" />
           </div>
         </div>
       </section>

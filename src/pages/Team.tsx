@@ -4,6 +4,13 @@ import { Tag, CTABanner } from "../components/UI";
 import SEO from "../components/SEO";
 import { FOUNDER, CULTURE_VALUES, TEAM_MEMBERS } from "../data/team.js";
 
+const toSlug = (name) =>
+  name
+    .toLowerCase()
+    .trim()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/(^-|-$)/g, "");
+
 export default function Team() {
   return (
     <div className="overflow-x-hidden">
@@ -17,16 +24,16 @@ export default function Team() {
         <Tag>Our Founder</Tag>
         <div className="mt-5 grid grid-cols-1 items-stretch gap-10 lg:grid-cols-2 relative z-10">
           <div className="flex items-stretch justify-center lg:justify-start">
-            <div className="relative w-full max-w-[520px]">
+            <div className="relative w-full max-w-[460px]">
               <div className="absolute -left-6 -top-6 h-44 w-44 rounded-full bg-gradient-to-br from-brand/20 to-pink-50 blur-[28px]" aria-hidden="true" />
  
-              <div className="relative h-full min-h-[420px] overflow-hidden rounded-[32px] border-4 border-white/90 bg-white shadow-xl">
+              <div className="relative aspect-square w-full overflow-hidden rounded-[32px] border-4 border-white/90 bg-white shadow-xl">
                 <img
-                  src="https://picsum.photos/seed/sociesto-founder/760/640"
+                  src={FOUNDER.image || "/team/founder.jpg"}
                   alt={`Founder — ${FOUNDER.name}`}
                   loading="lazy"
                   decoding="async"
-                  className="h-full w-full object-cover"
+                  className="h-full w-full object-cover object-top"
                 />
                 <div className="absolute bottom-6 left-6 right-6">
                   <span className="inline-flex items-center rounded-full bg-brand px-3 py-2 text-sm font-bold uppercase text-white shadow-sm">{FOUNDER.name}</span>
@@ -101,13 +108,15 @@ export default function Team() {
           <div className="mt-10 grid grid-cols-1 gap-6 text-left sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
             {TEAM_MEMBERS.map((m) => (
               <div key={m.name} data-reveal className={`reveal-up card ${m.tone} overflow-hidden`}>
-                <img
-                  src={`https://picsum.photos/seed/${m.name.replace(/\s/g, "")}/400/460`}
-                  alt={m.name}
-                  loading="lazy"
-                  decoding="async"
-                  className="h-56 w-full object-cover"
-                />
+                <div className="aspect-square w-full overflow-hidden bg-white/60">
+                  <img
+                    src={m.image || `/team/${toSlug(m.name)}.jpg`}
+                    alt={m.name}
+                    loading="lazy"
+                    decoding="async"
+                    className="h-full w-full object-cover object-top"
+                  />
+                </div>
                 <div className="p-5">
                   <p className="font-georgia text-lg font-bold text-ink">{m.name}</p>
                   <p className={`text-xs font-bold uppercase tracking-wide text-white inline-block max-w-full mt-1 px-2 py-0.5 rounded-full ${m.color}`}>

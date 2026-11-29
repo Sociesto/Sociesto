@@ -41,9 +41,27 @@ export const GROWTH_STEPS = [
 ];
 
 export const TESTIMONIALS = [
-  { name: "Sarah Thompson", role: "Marketing Manager, Bloom Cosmetics", stars: 5, tone: "card--orange", quote: "Within just a few months, our engagement doubled and we started receiving more qualified leads than ever before. The team's strategy and execution exceeded our expectations." },
-  { name: "James Carter", role: "Founder, Growth Hub", stars: 4, tone: "card--sky", quote: "Sociesto brought clarity to our marketing. Every campaign felt intentional, and the results spoke for themselves within the first quarter." },
-  { name: "Olivia Martin", role: "Business Owner, Martini Studio", stars: 5, tone: "card--yellow", quote: "Great communication, sharp creative, and real numbers to show for it. It genuinely feels like having an in-house growth team." },
+  {
+    name: "Dieksha Priyaa Mishra",
+    role: "Founder, Smarrtifai",
+    stars: 5,
+    tone: "card--orange",
+    quote: "Sociesto helped us bring more structure and direction to our digital marketing. From understanding our audience to creating campaigns that actually connect, their approach made our brand's online presence feel much more purposeful.",
+  },
+  {
+    name: "Amrik",
+    role: "Owner, Turban Coffee Cafe (Food & Beverage Business)",
+    stars: 4,
+    tone: "card--sky",
+    quote: "Sociesto helped us give our café a much stronger identity online. From creative social media content to consistent branding, they've made our digital presence feel as inviting as the experience we offer in person. We've loved the fresh ideas and attention to detail.",
+  },
+  {
+    name: "Shivani",
+    role: "Salon Owner, Nails by Shivani",
+    stars: 5,
+    tone: "card--yellow",
+    quote: "Working with Sociesto has made a real difference in how we showcase our nail salon online. Their creative approach to content captures our work beautifully, and our social media now feels more polished, consistent, and aligned with our brand. It's been a great experience working with their team.",
+  },
 ];
 
 export const PROCESS_STEPS = [

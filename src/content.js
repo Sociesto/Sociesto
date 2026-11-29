@@ -25,12 +25,26 @@ export const SERVICES = [
     highlights: ["Budgets reallocated monthly based on real performance", "Plain-English reporting, not vanity metrics", "One strategist owns your account end to end"],
   },
   {
-    icon: "🎬", color: "from-emerald-400 to-emerald-500", tone: "card--mint", title: "Motion & Video",
-    desc: "Animation and video production that brings your brand story to life across every touchpoint.",
-    details: "From concept and storyboarding through shooting and post-production, we produce short-form video and explainer content built to convert — sized and cut for the platforms your audience actually watches, whether that's a paid pre-roll, a product explainer, or a scroll-stopping reel.",
-    image: "https://picsum.photos/seed/motion-video/1000/700",
-    items: ["Concept & storyboarding", "Motion graphics & animation", "Explainer video production", "Short-form social edits", "Voiceover & sound design", "Multi-format platform exports"],
-    highlights: ["Every edit sized for the platform it's going on", "Storyboards signed off before production starts", "Source files delivered, not just the final export"],
+    icon: "📈",
+    color: "from-emerald-400 to-emerald-500",
+    tone: "card--mint",
+    title: "Performance Marketing",
+    desc: "Data-driven paid acquisition campaigns engineered to maximize ROAS and scale revenue.",
+    details: "From audience research and funnel mapping through ad creative testing and bid optimization, we manage high-converting paid media campaigns across Meta, Google, and LinkedIn — turning ad spend into predictable, measurable pipeline and revenue.",
+    image: "https://picsum.photos/seed/performance-marketing/1000/700",
+    items: [
+      "Meta & Google Ads management",
+      "Full-funnel campaign architecture",
+      "A/B creative & copy testing",
+      "Conversion tracking & pixel setup",
+      "Retargeting & lookalike scaling",
+      "ROAS & CAC optimization",
+    ],
+    highlights: [
+      "Every rupee tracked from click to conversion",
+      "Weekly creative testing to beat ad fatigue",
+      "Live attribution dashboards, not vanity metrics",
+    ],
   },
 ];
 

@@ -22,9 +22,9 @@ const FIELDS = [
 ];
 
 const SOCIALS = [
-  { label: "Instagram", short: "IG", href: "https://instagram.com/sociesto" },
-  { label: "LinkedIn", short: "in", href: "https://linkedin.com/company/sociesto" },
-  { label: "Facebook", short: "FB", href: "https://facebook.com/sociesto" },
+  { label: "Instagram", short: "IG", href: "https://www.instagram.com/sociesto_/" },
+  { label: "LinkedIn", short: "in", href: "https://www.linkedin.com/company/sociesto/home/?viewAsMember=true" },
+  // { label: "Facebook", short: "FB", href: "https://facebook.com/sociesto" },
 ];
 
 const TESTIMONIALS = [
