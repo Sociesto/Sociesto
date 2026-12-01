@@ -1,7 +1,7 @@
 // Site-wide configuration single source of truth
 export const SITE_CONFIG = {
   siteUrl: "https://www.sociesto.com/",
-  portfolioUrl: "https://sociesto-portfolioo.netlify.app/",
+  portfolioUrl: "https://portfolio.sociesto.com/",
   careersApplyUrl: "#",
   whatsappNumber: "919211783146",
   contactEmail: "sociesto@gmail.com",
